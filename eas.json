@@ -1,0 +1,40 @@
+{
+  "cli": {
+    "version": ">= 12.0.0",
+    "appVersionSource": "local"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://dklmaglychlargziqqdk.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_KEY": "sb_publishable_a9K3HfNnlm1WlxEhTa1r5Q_LuyUxhV5",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "sb_publishable_a9K3HfNnlm1WlxEhTa1r5Q_LuyUxhV5"
+      }
+    },
+    "production": {
+      "android": {
+        "buildType": "apk"
+      },
+      "autoIncrement": true,
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://dklmaglychlargziqqdk.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_KEY": "sb_publishable_a9K3HfNnlm1WlxEhTa1r5Q_LuyUxhV5",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "sb_publishable_a9K3HfNnlm1WlxEhTa1r5Q_LuyUxhV5"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}

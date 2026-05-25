@@ -1,24 +1,55 @@
 {
   "expo": {
-    "name": "Bank",
-    "slug": "Bank",
+    "name": "Lombard Odier",
+    "slug": "bank",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
+    "scheme": "bank",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.lombardodier.premiumbanking",
+      "buildNumber": "1"
     },
     "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      "package": "com.lombardodier.premiumbanking",
+      "versionCode": 9,
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE",
+        "CAMERA",
+        "READ_MEDIA_IMAGES"
+      ],
+      "softwareKeyboardLayoutMode": "pan"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-logo.png",
+          "imageWidth": 280,
+          "resizeMode": "contain",
+          "backgroundColor": "#FFFFFF"
+        }
+      ],
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Lombard Odier needs access to your photos to upload KYC documents.",
+          "cameraPermission": "Lombard Odier needs camera access to capture KYC documents."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "60216fea-0aa4-4831-940c-1dc70abb37e0"
+      }
+    },
+    "owner": "neoklyn"
   }
 }
